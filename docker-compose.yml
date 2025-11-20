@@ -1,0 +1,19 @@
+services:
+  bot:
+    build: .
+    container_name: tg_llm_bot
+    env_file:
+      - .env
+    restart: unless-stopped
+
+
+
+#version: "3.9"
+#
+#services:
+#  bot:
+#    build: .
+#    container_name: tg_llm_bot
+#    restart: always
+#    env_file:
+#      - .env
